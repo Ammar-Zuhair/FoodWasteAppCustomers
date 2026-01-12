@@ -11,7 +11,10 @@
     "cap:open:android": "npx cap open android",
     "cap:build:android": "npm run build && npx cap sync && npx cap open android",
     "android": "expo run:android",
-    "ios": "expo run:ios"
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "build:web": "npx expo export --platform web",
+    "start": "expo start"
   },
   "dependencies": {
     "@capacitor/android": "^7.4.4",
@@ -24,12 +27,14 @@
     "@capacitor/network": "^7.0.3",
     "@capacitor/splash-screen": "^7.0.3",
     "@capacitor/status-bar": "^7.0.3",
+    "@expo/metro-runtime": "~6.1.2",
     "@react-native-community/cli-platform-android": "^20.0.2",
     "expo": "^54.0.30",
     "html5-qrcode": "^2.3.8",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0",
+    "react-dom": "19.1.0",
     "react-native": "^0.81.5",
+    "react-native-web": "^0.21.0",
     "react-router-dom": "^7.9.6"
   },
   "devDependencies": {
