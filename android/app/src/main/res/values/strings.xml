@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">HSA Consumer</string>
+    <string name="title_activity_main">HSA Consumer</string>
+    <string name="package_name">com.hsa.consumer</string>
+    <string name="custom_url_scheme">com.hsa.consumer</string>
+</resources>
